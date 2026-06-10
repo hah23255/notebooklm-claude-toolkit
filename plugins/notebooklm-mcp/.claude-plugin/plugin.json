@@ -1,0 +1,20 @@
+{
+  "name": "notebooklm-mcp",
+  "displayName": "NotebookLM MCP Server (optional)",
+  "version": "0.7.3",
+  "description": "Conversational tool-calling for NotebookLM via the notebooklm-mcp-cli MCP server (~35 tools: notebooks, sources, studio artifacts, research, downloads, sharing, batch, cross-notebook). Heavier than the skills plugin — its tools load into every session's context. Pinned to notebooklm-mcp-cli 0.7.3 (first post-SSRF-revert release). Planned migration: the official notebooklm-py MCP server (25 tools) once released. Requires Python 3.11+ and uv; authenticate with 'nlm login' after install.",
+  "author": {
+    "name": "hah23255",
+    "url": "https://github.com/hah23255"
+  },
+  "homepage": "https://github.com/jacob-bd/notebooklm-mcp-cli",
+  "repository": "https://github.com/hah23255/notebooklm-claude-toolkit",
+  "license": "MIT",
+  "keywords": ["notebooklm", "mcp", "google", "research"],
+  "mcpServers": {
+    "notebooklm": {
+      "command": "uvx",
+      "args": ["--from", "notebooklm-mcp-cli==0.7.3", "notebooklm-mcp"]
+    }
+  }
+}

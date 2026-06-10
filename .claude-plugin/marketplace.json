@@ -1,0 +1,20 @@
+{
+  "name": "notebooklm-toolkit",
+  "owner": {
+    "name": "hah23255"
+  },
+  "description": "NotebookLM for Claude Code: skills + auto-install hook (lightweight) and an optional MCP server plugin (heavier, opt-in).",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "notebooklm",
+      "source": "./plugins/notebooklm",
+      "description": "Skills + hook (~165 always-on tokens): /notebooklm full NotebookLM API (notebooks, sources, chat, podcasts, videos, slide decks, infographics, quizzes, mind maps) and /run-notebooklm verify/troubleshoot runbook. CLI auto-installed at session start."
+    },
+    {
+      "name": "notebooklm-mcp",
+      "source": "./plugins/notebooklm-mcp",
+      "description": "Optional MCP server (35 tools — costs context every session; install only if you want conversational tool-calling). Wires up notebooklm-mcp-cli, pinned. Will switch to the official notebooklm-py MCP server when it ships."
+    }
+  ]
+}
