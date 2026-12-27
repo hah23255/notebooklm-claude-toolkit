@@ -1,7 +1,7 @@
 {
   "name": "notebooklm",
   "displayName": "NotebookLM for Claude Code",
-  "version": "0.7.1",
+  "version": "0.8.7",
   "description": "Full programmatic access to Google NotebookLM: create notebooks, add sources (URLs, YouTube, PDFs, Drive), chat with citations, and generate/download audio overviews, videos, slide decks, infographics, quizzes, flashcards, and mind maps. Bundles the notebooklm-py agent skill, a run/verify skill, and a SessionStart hook that installs the CLI. Version tracks the vendored notebooklm-py skill.",
   "author": {
     "name": "hah23255",

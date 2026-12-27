@@ -12,7 +12,7 @@ say() { printf '%s\n' "$*"; }
 # 1. CLI installed and importable?
 if ! command -v notebooklm >/dev/null 2>&1; then
   say "FAIL: 'notebooklm' CLI not on PATH. Install with:"
-  say "  pip install 'notebooklm-py[browser]'"
+  say "  pip install 'notebooklm-py[browser]==0.8.7'"
   exit 3
 fi
 VERSION=$(notebooklm --version 2>&1) || { say "FAIL: notebooklm --version errored: $VERSION"; exit 3; }

@@ -46,7 +46,7 @@ Non-interactive: `claude plugin marketplace add hah23255/notebooklm-claude-toolk
 ## First-time auth (required once per machine)
 
 ```bash
-pip install "notebooklm-py[browser]"   # pip3 / python3 -m pip on Debian/Ubuntu
+pip install "notebooklm-py[browser]==0.8.7"  # pip3 / python3 -m pip on Debian/Ubuntu
 playwright install chromium            # ~130 MB; needed for login, not for env-var auth
 notebooklm login                       # opens a browser for Google sign-in
 notebooklm doctor                      # verify: all checks pass
