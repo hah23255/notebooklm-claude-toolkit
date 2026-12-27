@@ -12,7 +12,7 @@ Google NotebookLM. It is driven entirely from the shell — the driver is
 ## Prerequisites
 
 ```bash
-pip install "notebooklm-py[browser]"     # pip3 / python3 -m pip on Debian/Ubuntu
+pip install "notebooklm-py[browser]==0.8.7"  # pip3 / python3 -m pip on Debian/Ubuntu
 # Only needed before interactive 'notebooklm login' (not for env-var auth):
 playwright install chromium              # ~130 MB, one-time
 ```
@@ -77,7 +77,7 @@ notebooklm ask "one-line summary?"   # grounded chat
 
 ## Gotchas
 
-- `pip install "notebooklm-py[browser]"` installs the Playwright *package* but
+- `pip install "notebooklm-py[browser]==0.8.7"` installs the Playwright *package* but
   **not** the Chromium binary — `notebooklm login` and browser-based
   `auth refresh` fail with `Executable doesn't exist` until you run
   `playwright install chromium`. Env-var auth needs no browser at all.
@@ -102,7 +102,7 @@ notebooklm ask "one-line summary?"   # grounded chat
 
 | Symptom | Fix |
 |---------|-----|
-| `'notebooklm' CLI not on PATH` | `pip install "notebooklm-py[browser]"` (or `pip3` / `python3 -m pip`) |
+| `'notebooklm' CLI not on PATH` | `pip install "notebooklm-py[browser]==0.8.7"` (or `pip3` / `python3 -m pip`) |
 | `Storage file not found: .../storage_state.json` | Not logged in — use one of the Auth paths above |
 | `Missing required cookies: __Secure-1PSIDTS` | Cookie set incomplete; regenerate via full `notebooklm login` on a desktop |
 | `Executable doesn't exist at .../chrome...` | `playwright install chromium` |
